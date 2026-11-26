@@ -31,9 +31,26 @@
 //   same clock as the yoghurt. The punchline lands at the end, needs no
 //   setup, and is quotable cold.
 //
-// FINAL ENTRY (v2):
+// v2's defect, found on a cold read:
+//  The machine's voice rests on a single verb, "beeped". Everything
+//  else in the line could be said by any human roaster standing behind
+//  the shopper. The till's most recognisable, most quotable phrase —
+//  "Unexpected item in the bagging area" — is never used, so the line
+//  never actually sounds like the machine.
+//
+// REVISION to v3 — why:
+// - Keeps the charge-sheet opening and the expiry punchline (v2's
+//   strengths) untouched.
+// - Replaces "I've beeped your entire personality" with the machine's
+//   own error message: "Unexpected item in the bagging area: your
+//   entire personality." The till now literally flags the shopper's
+//   personality as an unscanned item that does not belong — the voice
+//   is unmistakably the machine's, not a comedian's, and the line is
+//   quotable cold because the catchphrase carries it.
+//
+// FINAL ENTRY (v3):
 const ENTRY =
-  "Twelve yoghurts. Zero spoons. Zero meals. I've beeped your entire personality and it expires in three days.";
+  "Twelve yoghurts. Zero spoons. Zero meals. Unexpected item in the bagging area: your entire personality. It expires in three days.";
 
 // Gate check (matches the bounty: /output/entry.txt, UTF-8, 1-200 chars,
 // a single non-blank line).

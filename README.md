@@ -10,11 +10,11 @@ Entry for the [make.fun bounty "The Self-Checkout Is Judging You"](https://make.
 
 ## The entry
 
-One line, 107 characters, in the voice of a smug self-checkout machine judging a shopper who bought twelve yoghurts and nothing else:
+One line, 129 characters, in the voice of a smug self-checkout machine judging a shopper who bought twelve yoghurts and nothing else:
 
-> Twelve yoghurts. Zero spoons. Zero meals. I've beeped your entire personality and it expires in three days.
+> Twelve yoghurts. Zero spoons. Zero meals. Unexpected item in the bagging area: your entire personality. It expires in three days.
 
-The machine reads the basket out like a charge sheet — twelve yoghurts, no spoon, no meal — then beeps the shopper's personality the way it beeps a barcode, and closes on the expiry: the personality runs out in three days, same clock as the yoghurt.
+The machine reads the basket out like a charge sheet — twelve yoghurts, no spoon, no meal — then flags the shopper's personality itself as an unexpected item in the bagging area, and closes on the expiry: the personality runs out in three days, same clock as the yoghurt.
 
 ## How it works
 
